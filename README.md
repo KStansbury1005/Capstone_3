@@ -1,2 +1,2 @@
 # Capstone_3
-PowerBI Visuals for EmporiUm Books
+Sales Analyisis for EmporiUm Bookstore using Power BI, Power Query, and DAX.
