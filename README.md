@@ -14,3 +14,14 @@ Evaluate sale performances by category
 Compare sales performaces
 Indentify top selling books and their authors
 Develop business insights for regional sales management. 
+
+Phase 1: Data Cleaning and Transformation
+-Cleaned and standardized all seven Excel worksheets
+-Separated Management Team data into Regional Directors, State Managers, and Regional Assignments.
+Standardized state names, category codes, and data types. 
+Prepared Store Sales and Online Sales for data modeling.
+Formatted shipping volume discounts as percentages.
+Imported and transformed Book List into 90 structured records. 
+Territories NYC and CT are assigned within the East reggion. 
+
+Next Phase: Data modeling, dimensions, and relationships...
