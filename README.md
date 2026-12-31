@@ -25,3 +25,7 @@ Imported and transformed Book List into 90 structured records.
 Territories NYC and CT are assigned within the East reggion. 
 
 Next Phase: Data modeling, dimensions, and relationships...
+
+
+Finalize EmporiUm Power BI 
+capstone with completed dashboards, DAX measures, territory analysis, and video presentation
